@@ -1,0 +1,4 @@
+interface:
+  display_name: "销售开发信终稿"
+  short_description: "先背调客户需求，再生成专属、自然且容易获得回复的销售开发信"
+  default_prompt: "Use $write-sales-outreach-email to research the prospect, identify a verified internal product or collection anchor, and draft a plain, specific outreach email with one concrete micro-deliverable CTA."
